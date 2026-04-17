@@ -8,7 +8,7 @@ double a, b, c, Perimetr, PoluPerimetr, Ploshad;
 int main()
 {
 	setlocale(LC_ALL, "rus");
-	cout << "Введите значения сторон треугольника:" << endl;
+	cout << "Введите  3 стороны треугольника:" << endl;
 	cin >> a >> b >> c;
 	if (a <= 0 || b <= 0 || c <= 0)
 	{
